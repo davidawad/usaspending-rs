@@ -1,0 +1,49 @@
+{
+ "results": [
+  {
+   "agency_id": 1525,
+   "toptier_code": "247",
+   "abbreviation": "AAHC",
+   "agency_name": "400 Years of African-American History Commission",
+   "congressional_justification_url": null,
+   "active_fy": "2026",
+   "active_fq": "4",
+   "outlay_amount": 0.0,
+   "obligated_amount": 0.0,
+   "budget_authority_amount": 0.0,
+   "current_total_budget_authority_amount": 14142952299307.62,
+   "percentage_of_total_budget_authority": 0.0,
+   "agency_slug": "400-years-of-african-american-history-commission"
+  },
+  {
+   "agency_id": 1146,
+   "toptier_code": "310",
+   "abbreviation": "USAB",
+   "agency_name": "Access Board",
+   "congressional_justification_url": "https://www.access-board.gov/cj",
+   "active_fy": "2026",
+   "active_fq": "4",
+   "outlay_amount": 11479245.99,
+   "obligated_amount": 9669384.32,
+   "budget_authority_amount": 13203111.6,
+   "current_total_budget_authority_amount": 14142952299307.62,
+   "percentage_of_total_budget_authority": 9.335470643315661e-07,
+   "agency_slug": "access-board"
+  },
+  {
+   "agency_id": 1136,
+   "toptier_code": "302",
+   "abbreviation": "ACUS",
+   "agency_name": "Administrative Conference of the U.S.",
+   "congressional_justification_url": "https://www.acus.gov/cj",
+   "active_fy": "2026",
+   "active_fq": "4",
+   "outlay_amount": 3299063.16,
+   "obligated_amount": 3387560.64,
+   "budget_authority_amount": 3475064.83,
+   "current_total_budget_authority_amount": 14142952299307.62,
+   "percentage_of_total_budget_authority": 2.457100014521102e-07,
+   "agency_slug": "administrative-conference-of-the-us"
+  }
+ ]
+}

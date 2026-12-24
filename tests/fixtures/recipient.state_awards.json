@@ -1,0 +1,20 @@
+[
+ {
+  "type": "contracts",
+  "amount": 4170807097.67,
+  "count": 30029,
+  "total_outlays": 0.0
+ },
+ {
+  "type": "direct_payments",
+  "amount": 6413168392.22,
+  "count": 40385,
+  "total_outlays": 0.0
+ },
+ {
+  "type": "grants",
+  "amount": 6555387327.93,
+  "count": 903,
+  "total_outlays": 0.0
+ }
+]

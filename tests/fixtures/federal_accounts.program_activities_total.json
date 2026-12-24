@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "obligations": 3861520.66,
+   "code": "0001",
+   "name": "TECHNICAL AND SCIENTIFIC ACTIVITIES",
+   "type": "PAC/PAN"
+  }
+ ],
+ "page_metadata": {
+  "page": 1,
+  "total": 1,
+  "limit": 10,
+  "next": null,
+  "previous": null,
+  "hasNext": false,
+  "hasPrevious": false
+ }
+}

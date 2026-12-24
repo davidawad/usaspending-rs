@@ -1,0 +1,71 @@
+{
+ "page_metadata": {
+  "page": 1,
+  "total": 85,
+  "limit": 10,
+  "next": 2,
+  "previous": null,
+  "hasNext": true,
+  "hasPrevious": false
+ },
+ "results": [
+  {
+   "fiscal_year": 2025,
+   "fiscal_period": 5,
+   "current_total_budget_authority_amount": 6299080561400.68,
+   "total_budgetary_resources": 14297107728300.2,
+   "percent_of_total_budgetary_resources": 44.06,
+   "recent_publication_date": "2025-04-01T19:20:01.198430Z",
+   "recent_publication_date_certified": true,
+   "tas_account_discrepancies_totals": {
+    "gtas_obligation_total": 761060247110.98,
+    "tas_accounts_total": 761060247110.98,
+    "tas_obligation_not_in_gtas_total": 0.0,
+    "missing_tas_accounts_count": 0
+   },
+   "obligation_difference": 0.0,
+   "unlinked_contract_award_count": 75,
+   "unlinked_assistance_award_count": 1,
+   "assurance_statement_url": "https://files.usaspending.gov/agency_submissions/2025-P05-020_Department%20of%20the%20Treasury%20(TREAS)-Agency_Comments.txt"
+  },
+  {
+   "fiscal_year": 2021,
+   "fiscal_period": 11,
+   "current_total_budget_authority_amount": 5752078464540.15,
+   "total_budgetary_resources": 15795890204506.89,
+   "percent_of_total_budgetary_resources": 36.42,
+   "recent_publication_date": "2021-09-29T20:35:18.553699Z",
+   "recent_publication_date_certified": true,
+   "tas_account_discrepancies_totals": {
+    "gtas_obligation_total": 2103418165578.13,
+    "tas_accounts_total": 2103360280934.28,
+    "tas_obligation_not_in_gtas_total": 57884643.85,
+    "missing_tas_accounts_count": 1
+   },
+   "obligation_difference": 0.0,
+   "unlinked_contract_award_count": 88,
+   "unlinked_assistance_award_count": 18,
+   "assurance_statement_url": "https://files.usaspending.gov/agency_submissions/2021-P11-020_Department%20of%20the%20Treasury%20(TREAS)-Agency_Comments.txt"
+  },
+  {
+   "fiscal_year": 2026,
+   "fiscal_period": 6,
+   "current_total_budget_authority_amount": 5571762503572.39,
+   "total_budgetary_resources": 16146657299383.3,
+   "percent_of_total_budgetary_resources": 34.51,
+   "recent_publication_date": "2026-04-29T16:15:52.453823Z",
+   "recent_publication_date_certified": true,
+   "tas_account_discrepancies_totals": {
+    "gtas_obligation_total": 2075613753947.88,
+    "tas_accounts_total": 1037806876973.94,
+    "tas_obligation_not_in_gtas_total": 0.0,
+    "missing_tas_accounts_count": 0
+   },
+   "obligation_difference": 0.0,
+   "unlinked_contract_award_count": 69,
+   "unlinked_assistance_award_count": null,
+   "assurance_statement_url": "https://files.usaspending.gov/agency_submissions/2026-P06-020_Department%20of%20the%20Treasury%20(TREAS)-Agency_Comments.txt"
+  }
+ ],
+ "messages": []
+}

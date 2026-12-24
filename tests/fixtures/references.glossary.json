@@ -1,0 +1,36 @@
+{
+ "page_metadata": {
+  "page": 1,
+  "count": 151,
+  "next": null,
+  "previous": null,
+  "hasNext": false,
+  "hasPrevious": false
+ },
+ "results": [
+  {
+   "term": "Submission Period",
+   "slug": "submission-period",
+   "data_act_term": null,
+   "plain": "The submission period shows when federal agencies submit their financial data. It is displayed as a fiscal year (e.g., “FY 2020” or “FY20” for fiscal year 2020, covering October 2019 through September 2020) followed by a month (e.g., “P01” for October, which is the first month of the fiscal year) or quarter (e.g., “Q1” for the first quarter of the fiscal year, covering October through December). For example, “FY19 P10” indicates a submission whose data covers the period of July 2019.\n\nStarting with the June 2020 reporting period, most federal agencies began submitting their account data (Files A, B, and C) to the Treasury DATA Act Broker on a monthly basis rather than on the previous quarterly schedule. As of October 2021 (FY22 Q1), all agencies are required to report on a monthly basis. More information about the agency account data reporting policy is found in OMB’s Memorandum M-20-21 (Appendix A, Section III).",
+   "official": null,
+   "resources": "[Memorandum M-20-21](https://www.whitehouse.gov/wp-content/uploads/2020/04/Implementation-Guidance-for-Supplemental-Funding-Provided-in-Response.pdf)"
+  },
+  {
+   "term": "Task Order Contract",
+   "slug": "task-order-contract",
+   "data_act_term": null,
+   "plain": "An Indefinite Quantity Contract for services (not supplies) is sometimes referred to as a Task Order Contract. With this type of contract, the government promises to buy services over a period of time from a vendor. Instead of an exact amount, it sets a range with a minimum and maximum.",
+   "official": null,
+   "resources": "Learn more from the [FPDS IDC page](https://www.fpds.gov/help/Indefinite_Delivery_Contract.htm)"
+  },
+  {
+   "term": "Transaction",
+   "slug": "transaction",
+   "data_act_term": null,
+   "plain": "A transaction can be the initial contract, grant, loan, or insurance award or any amendment or modification to that award.",
+   "official": null,
+   "resources": null
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "funding": [
+  {
+   "def_code": "1",
+   "amount": 385487945563.03
+  },
+  {
+   "def_code": "2",
+   "amount": 6864028000.0
+  },
+  {
+   "def_code": "3",
+   "amount": 13638020794.95
+  }
+ ],
+ "total_budget_authority": 68572375835345.14,
+ "spending": {
+  "award_obligations": 30037078769996.68,
+  "award_outlays": 24348036506118.51,
+  "total_obligations": 67086354743131.24,
+  "total_outlays": 65518532522248.11
+ },
+ "additional": null
+}

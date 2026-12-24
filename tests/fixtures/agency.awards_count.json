@@ -1,0 +1,46 @@
+{
+ "results": [
+  [
+   {
+    "awarding_toptier_agency_name": "Department of Agriculture",
+    "awarding_toptier_agency_code": "012",
+    "contracts": 4713,
+    "direct_payments": 3805024,
+    "grants": 3962,
+    "idvs": 418,
+    "loans": 6303,
+    "other": 535
+   },
+   {
+    "awarding_toptier_agency_name": "General Services Administration",
+    "awarding_toptier_agency_code": "047",
+    "contracts": 197963,
+    "direct_payments": 0,
+    "grants": 0,
+    "idvs": 17094,
+    "loans": 0,
+    "other": 0
+   },
+   {
+    "awarding_toptier_agency_name": "Department of Housing and Urban Development",
+    "awarding_toptier_agency_code": "086",
+    "contracts": 170,
+    "direct_payments": 26102,
+    "grants": 1121,
+    "idvs": 53,
+    "loans": 74527,
+    "other": 32
+   }
+  ]
+ ],
+ "page_metadata": {
+  "page": 1,
+  "total": 68,
+  "limit": 10,
+  "next": 2,
+  "previous": null,
+  "hasNext": true,
+  "hasPrevious": false
+ },
+ "messages": []
+}

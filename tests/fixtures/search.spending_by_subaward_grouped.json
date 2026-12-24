@@ -1,0 +1,37 @@
+{
+ "limit": 10,
+ "results": [
+  {
+   "award_id": "ZZ65",
+   "subaward_count": 0,
+   "subaward_obligation": 0.0,
+   "award_obligation": 5947.04,
+   "subaward_to_award_ratio": 0.0,
+   "award_generated_internal_id": "CONT_AWD_ZZ65_9700_W91RUS11A0007_9700"
+  },
+  {
+   "award_id": "ZZ62",
+   "subaward_count": 0,
+   "subaward_obligation": 0.0,
+   "award_obligation": 1893441.0,
+   "subaward_to_award_ratio": 0.0,
+   "award_generated_internal_id": "CONT_AWD_ZZ62_9700_W912L812D0024_9700"
+  },
+  {
+   "award_id": "ZZ61",
+   "subaward_count": 0,
+   "subaward_obligation": 0.0,
+   "award_obligation": 98325.68,
+   "subaward_to_award_ratio": 0.0,
+   "award_generated_internal_id": "CONT_AWD_ZZ61_9700_W91RUS11A0007_9700"
+  }
+ ],
+ "page_metadata": {
+  "page": 1,
+  "hasNext": false
+ },
+ "messages": [
+  "This endpoint is under active development and subject to change",
+  "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. "
+ ]
+}

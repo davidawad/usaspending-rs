@@ -1,0 +1,30 @@
+{
+ "results": [
+  {
+   "naics": "11",
+   "naics_description": "Agriculture, Forestry, Fishing and Hunting",
+   "year_retired": null,
+   "count": 64,
+   "children": [
+    {
+     "naics": "1111",
+     "naics_description": "Oilseed and Grain Farming",
+     "year_retired": null,
+     "count": 8
+    },
+    {
+     "naics": "1112",
+     "naics_description": "Vegetable and Melon Farming",
+     "year_retired": null,
+     "count": 2
+    },
+    {
+     "naics": "1113",
+     "naics_description": "Fruit and Tree Nut Farming",
+     "year_retired": null,
+     "count": 9
+    }
+   ]
+  }
+ ]
+}

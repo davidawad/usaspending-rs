@@ -1,0 +1,18 @@
+[
+ {
+  "recipient_id": "6f7feb09-17c6-5de5-9151-7369ed48775b-C",
+  "name": "HOLLINGSWORTH & VOSE CO",
+  "duns": "364440941",
+  "uei": "N4NUFT71WE23",
+  "amount": 0,
+  "state_province": "GA"
+ },
+ {
+  "recipient_id": "16b4c331-8678-0454-9aad-c1a227b582a6-C",
+  "name": "HOLLINGSWORTH & VOSE COMPANY",
+  "duns": "001006360",
+  "uei": "GLS1FE2MVMY6",
+  "amount": 0,
+  "state_province": "MA"
+ }
+]

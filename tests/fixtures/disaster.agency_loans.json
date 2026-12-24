@@ -1,0 +1,88 @@
+{
+ "totals": {
+  "obligation": 851948854544.53,
+  "outlay": 851919386927.88,
+  "face_value_of_loan": 1190250491614.36,
+  "award_count": 14961653
+ },
+ "results": [
+  {
+   "id": 803,
+   "code": "073",
+   "description": "Small Business Administration",
+   "award_count": 14961593,
+   "obligation": 851928028288.62,
+   "outlay": 851918780384.25,
+   "face_value_of_loan": 1190073994454.04,
+   "children": [
+    {
+     "id": 803,
+     "code": "7300",
+     "description": "Small Business Administration",
+     "award_count": 14961593,
+     "obligation": 851928028288.62,
+     "outlay": 851918780384.25,
+     "face_value_of_loan": 1190073994454.04
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "code": "012",
+   "description": "Department of Agriculture",
+   "award_count": 59,
+   "obligation": 20727212.28,
+   "outlay": 507500.0,
+   "face_value_of_loan": 152010326.32,
+   "children": [
+    {
+     "id": 95,
+     "code": "12E4",
+     "description": "Rural Business Cooperative Service",
+     "award_count": 58,
+     "obligation": 2462491.73,
+     "outlay": 507500.0,
+     "face_value_of_loan": 134139123.0
+    },
+    {
+     "id": 95,
+     "code": "12D2",
+     "description": "Farm Service Agency",
+     "award_count": 1,
+     "obligation": 18264720.55,
+     "outlay": 0.0,
+     "face_value_of_loan": 17871203.32
+    }
+   ]
+  },
+  {
+   "id": 1522,
+   "code": "077",
+   "description": "U.S. International Development Finance Corporation",
+   "award_count": 1,
+   "obligation": 99043.63,
+   "outlay": 99043.63,
+   "face_value_of_loan": 24486834.0,
+   "children": [
+    {
+     "id": 1522,
+     "code": "7700",
+     "description": "U.S. International Development Finance Corporation",
+     "award_count": 1,
+     "obligation": 99043.63,
+     "outlay": 99043.63,
+     "face_value_of_loan": 24486834.0
+    }
+   ]
+  }
+ ],
+ "page_metadata": {
+  "page": 1,
+  "total": 3,
+  "limit": 10,
+  "next": null,
+  "previous": null,
+  "hasNext": false,
+  "hasPrevious": false
+ }
+}

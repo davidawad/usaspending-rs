@@ -1,0 +1,39 @@
+{
+ "category": "defc",
+ "spending_level": "transactions",
+ "limit": 10,
+ "page_metadata": {
+  "page": 1,
+  "next": 2,
+  "previous": null,
+  "hasNext": true,
+  "hasPrevious": false
+ },
+ "results": [
+  {
+   "id": null,
+   "code": "Q",
+   "name": "Not Designated Nonemergency/Emergency/Disaster/Wildfire Suppression",
+   "amount": 477915392690.32,
+   "total_outlays": null
+  },
+  {
+   "id": null,
+   "code": "N",
+   "name": "Coronavirus Aid, Relief, and Economic Security Act or the CARES Act",
+   "amount": 174514636590.62,
+   "total_outlays": null
+  },
+  {
+   "id": null,
+   "code": "AAB",
+   "name": "Consolidated Appropriations Act, 2023",
+   "amount": 25681711603.85,
+   "total_outlays": null
+  }
+ ],
+ "messages": [
+  "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. ",
+  "'subawards' will be deprecated in the future. Set ‘spending_level’ to ‘subawards’ instead. See documentation for more information. "
+ ]
+}

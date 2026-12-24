@@ -1,0 +1,119 @@
+{
+ "results": [
+  {
+   "id": "90",
+   "code": "90",
+   "description": "Other",
+   "award_count": null,
+   "obligation": 326511942.09,
+   "outlay": 326854192.97,
+   "children": [
+    {
+     "id": "147",
+     "code": "94.0",
+     "description": "Financial transfers",
+     "award_count": null,
+     "obligation": 306043742.95,
+     "outlay": 305882637.04
+    },
+    {
+     "id": "146",
+     "code": "92.0",
+     "description": "Undistributed",
+     "award_count": null,
+     "obligation": 20716417.83,
+     "outlay": 21007394.24
+    },
+    {
+     "id": "145",
+     "code": "91.0",
+     "description": "Unvouchered",
+     "award_count": null,
+     "obligation": -248218.69,
+     "outlay": -35838.31
+    }
+   ]
+  },
+  {
+   "id": "40",
+   "code": "40",
+   "description": "Grants and fixed charges",
+   "award_count": null,
+   "obligation": 2805543339861.08,
+   "outlay": 2790026893514.71,
+   "children": [
+    {
+     "id": "144",
+     "code": "44.0",
+     "description": "Refunds",
+     "award_count": null,
+     "obligation": -4052.28,
+     "outlay": -4052.28
+    },
+    {
+     "id": "143",
+     "code": "43.0",
+     "description": "Interest and dividends",
+     "award_count": null,
+     "obligation": 190042245.34,
+     "outlay": 190042297.28
+    },
+    {
+     "id": "142",
+     "code": "42.0",
+     "description": "Insurance claims and indemnities",
+     "award_count": null,
+     "obligation": 668527688536.33,
+     "outlay": 667088953223.54
+    }
+   ]
+  },
+  {
+   "id": "30",
+   "code": "30",
+   "description": "Acquisition of assets",
+   "award_count": null,
+   "obligation": 12614637092.83,
+   "outlay": 12083216915.99,
+   "children": [
+    {
+     "id": "140",
+     "code": "33.0",
+     "description": "Investments and loans",
+     "award_count": null,
+     "obligation": 8570128923.9,
+     "outlay": 8570128923.9
+    },
+    {
+     "id": "139",
+     "code": "32.0",
+     "description": "Land and structures",
+     "award_count": null,
+     "obligation": 466600649.14,
+     "outlay": 451363084.26
+    },
+    {
+     "id": "138",
+     "code": "31.0",
+     "description": "Equipment",
+     "award_count": null,
+     "obligation": 3577907519.79,
+     "outlay": 3061724907.83
+    }
+   ]
+  }
+ ],
+ "page_metadata": {
+  "page": 1,
+  "total": 6,
+  "limit": 10,
+  "next": null,
+  "previous": null,
+  "hasNext": false,
+  "hasPrevious": false
+ },
+ "totals": {
+  "obligation": 3103902619133.49,
+  "outlay": 3087108797374.53
+ }
+}

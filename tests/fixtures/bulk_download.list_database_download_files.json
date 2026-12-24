@@ -1,0 +1,11 @@
+{
+ "full_download_file": {
+  "file_name": "usaspending-db_20261206.zip",
+  "url": "https://files.usaspending.gov/database_download/usaspending-db_20261206.zip"
+ },
+ "subset_download_file": {
+  "file_name": "usaspending-db-subset_20261106.zip",
+  "url": "https://files.usaspending.gov/database_download/usaspending-db-subset_20261106.zip"
+ },
+ "messages": []
+}

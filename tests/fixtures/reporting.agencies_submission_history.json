@@ -1,0 +1,18 @@
+{
+ "page_metadata": {
+  "page": 1,
+  "total": 1,
+  "limit": 10,
+  "next": null,
+  "previous": null,
+  "hasNext": false,
+  "hasPrevious": false
+ },
+ "results": [
+  {
+   "publication_date": "2020-08-28T21:20:28.476636+00:00",
+   "certification_date": "2020-08-28T21:22:01.457142+00:00"
+  }
+ ],
+ "messages": []
+}

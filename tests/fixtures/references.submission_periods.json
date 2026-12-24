@@ -1,0 +1,40 @@
+{
+ "available_periods": [
+  {
+   "period_start_date": "2026-09-01T00:00:00Z",
+   "period_end_date": "2026-09-30T00:00:00Z",
+   "submission_start_date": "2026-10-21T00:00:00Z",
+   "submission_due_date": "2026-11-17T00:00:00Z",
+   "certification_due_date": "2026-11-17T00:00:00Z",
+   "submission_reveal_date": "2026-11-17T02:55:09.489413Z",
+   "submission_fiscal_year": 2026,
+   "submission_fiscal_quarter": 4,
+   "submission_fiscal_month": 12,
+   "is_quarter": false
+  },
+  {
+   "period_start_date": "2026-07-01T00:00:00Z",
+   "period_end_date": "2026-09-30T00:00:00Z",
+   "submission_start_date": "2026-10-21T00:00:00Z",
+   "submission_due_date": "2026-11-17T00:00:00Z",
+   "certification_due_date": "2026-11-17T00:00:00Z",
+   "submission_reveal_date": "2026-11-17T02:55:09.489413Z",
+   "submission_fiscal_year": 2026,
+   "submission_fiscal_quarter": 4,
+   "submission_fiscal_month": 12,
+   "is_quarter": true
+  },
+  {
+   "period_start_date": "2026-08-01T00:00:00Z",
+   "period_end_date": "2026-08-31T00:00:00Z",
+   "submission_start_date": "2026-09-21T00:00:00Z",
+   "submission_due_date": "2026-10-02T00:00:00Z",
+   "certification_due_date": "2026-11-17T00:00:00Z",
+   "submission_reveal_date": "2026-10-02T01:20:25.895652Z",
+   "submission_fiscal_year": 2026,
+   "submission_fiscal_quarter": 4,
+   "submission_fiscal_month": 11,
+   "is_quarter": false
+  }
+ ]
+}

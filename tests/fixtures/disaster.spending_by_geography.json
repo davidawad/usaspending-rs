@@ -1,0 +1,31 @@
+{
+ "geo_layer": "state",
+ "spending_type": "obligation",
+ "scope": "recipient_location",
+ "results": [
+  {
+   "amount": 12528170698.59,
+   "display_name": "Iowa",
+   "shape_code": "IA",
+   "population": 3190369,
+   "per_capita": 3926.87,
+   "award_count": 231079
+  },
+  {
+   "amount": 140197368377.95,
+   "display_name": "Texas",
+   "shape_code": "TX",
+   "population": 29145505,
+   "per_capita": 4810.26,
+   "award_count": 1780200
+  },
+  {
+   "amount": 27004241840.13,
+   "display_name": "Colorado",
+   "shape_code": "CO",
+   "population": 5773714,
+   "per_capita": 4677.1,
+   "award_count": 343853
+  }
+ ]
+}

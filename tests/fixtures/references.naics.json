@@ -1,0 +1,22 @@
+{
+ "results": [
+  {
+   "naics": "11",
+   "naics_description": "Agriculture, Forestry, Fishing and Hunting",
+   "year_retired": null,
+   "count": 64
+  },
+  {
+   "naics": "21",
+   "naics_description": "Mining, Quarrying, and Oil and Gas Extraction",
+   "year_retired": null,
+   "count": 38
+  },
+  {
+   "naics": "22",
+   "naics_description": "Utilities",
+   "year_retired": null,
+   "count": 15
+  }
+ ]
+}

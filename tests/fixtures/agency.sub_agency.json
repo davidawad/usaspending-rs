@@ -1,0 +1,106 @@
+{
+ "toptier_code": "086",
+ "fiscal_year": 2027,
+ "page_metadata": {
+  "page": 1,
+  "total": 7,
+  "limit": 10,
+  "next": null,
+  "previous": null,
+  "hasNext": false,
+  "hasPrevious": false
+ },
+ "results": [
+  {
+   "abbreviation": null,
+   "name": "Assistant Secretary for Public and Indian Housing",
+   "total_obligations": 6196890271.82,
+   "transaction_count": 9836,
+   "new_award_count": 9684,
+   "children": [
+    {
+     "code": "866601",
+     "name": "PIH : PIH NYNRO;OFFICE OF PUBLIC H",
+     "total_obligations": 712193348.0,
+     "transaction_count": 245,
+     "new_award_count": 238
+    },
+    {
+     "code": "866630",
+     "name": "PIH : LOSFO;PIH",
+     "total_obligations": 645224672.0,
+     "transaction_count": 197,
+     "new_award_count": 197
+    },
+    {
+     "code": "864415",
+     "name": "PIH : DAS FOR OFFICE OF FIELD OPERA",
+     "total_obligations": 591796251.0,
+     "transaction_count": 215,
+     "new_award_count": 214
+    }
+   ]
+  },
+  {
+   "abbreviation": null,
+   "name": "Assistant Secretary for Community Planning and Development",
+   "total_obligations": 1940726852.35,
+   "transaction_count": 1545,
+   "new_award_count": 881,
+   "children": [
+    {
+     "code": "863396",
+     "name": "CPD : CPD FIELD OFFICES REGION VI",
+     "total_obligations": 201361992.91,
+     "transaction_count": 95,
+     "new_award_count": 58
+    },
+    {
+     "code": "861783",
+     "name": "CPD : CPD FIELD OFFICES REGION III",
+     "total_obligations": 178588933.07,
+     "transaction_count": 88,
+     "new_award_count": 57
+    },
+    {
+     "code": "863065",
+     "name": "CPD : CPD FIELD OFFICES REGION V MI",
+     "total_obligations": 157481338.12,
+     "transaction_count": 86,
+     "new_award_count": 52
+    }
+   ]
+  },
+  {
+   "abbreviation": null,
+   "name": "Assistant Secretary for Housing--Federal Housing Commissioner",
+   "total_obligations": 1860260787.9,
+   "transaction_count": 91013,
+   "new_award_count": 90781,
+   "children": [
+    {
+     "code": "861539",
+     "name": "HSNG : ED MF HOUSING DIV",
+     "total_obligations": 810984296.86,
+     "transaction_count": 1596,
+     "new_award_count": 1578
+    },
+    {
+     "code": "861325",
+     "name": "HSNG : ED HSNG;MF HOUSING DIVISION",
+     "total_obligations": 455916362.0,
+     "transaction_count": 1768,
+     "new_award_count": 1760
+    },
+    {
+     "code": "864382",
+     "name": "HSNG : ED CASO;HSNG",
+     "total_obligations": 400264654.0,
+     "transaction_count": 1546,
+     "new_award_count": 1543
+    }
+   ]
+  }
+ ],
+ "messages": []
+}

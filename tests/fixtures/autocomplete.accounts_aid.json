@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "aid": "020",
+   "agency_name": "Department of the Treasury",
+   "agency_abbreviation": "TREAS"
+  },
+  {
+   "aid": "021",
+   "agency_name": "Department of the Army",
+   "agency_abbreviation": null
+  },
+  {
+   "aid": "024",
+   "agency_name": "Office of Personnel Management",
+   "agency_abbreviation": "OPM"
+  }
+ ]
+}

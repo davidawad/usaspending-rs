@@ -1,0 +1,35 @@
+{
+ "search_text": "Award",
+ "results": [
+  "Account Breakdown by Award (File C)",
+  "Award",
+  "Award Amount"
+ ],
+ "count": 10,
+ "matched_terms": [
+  {
+   "term": "Unlinked Award",
+   "slug": "unlinked-award",
+   "data_act_term": null,
+   "plain": "There are two distinct datasets transmitted to USAspending for agency awards—File C and Files D. File C is submitted and published on the site on a monthly or quarterly basis from audited agency financial systems. File D1 (procurement) and File D2 (financial assistance) data is generated from award reporting data submitted by agencies to other systems and updated on USAspending as frequently as daily.  Because these data originate from different communities and systems within agencies that are subject to different policies and reporting requirements, there are sometimes gaps between the awards captured in each dataset.\n \nUnlinked awards lack a shared award ID that allows a match between financial system data and award reporting data. As a result, such awards only show up in some parts of the site and are missing their full context. For example, awards found in File C but not in File D lack recipient and CFDA Program information and thus, will not have an Award Summary page.",
+   "official": null,
+   "resources": null
+  },
+  {
+   "term": "Account Breakdown by Award (File C)",
+   "slug": "account-breakdown-by-award-file-c",
+   "data_act_term": null,
+   "plain": "Account Breakdown by Award (File C) is one of the three files that each agency publishes to USAspending.gov in its financial data submission each month (or quarter for some agencies). The file stems from the agency’s audited financial system and includes data on award spending only (i.e., excludes non-award spending). Account Breakdown by Award (File C) provides details such as the timing, type, and recipient for each award. \nWhen you see a reference to Account Breakdown by Award (File C) on the site, the reference is to the dataset comprising all agency Files C and not one specific agency file.",
+   "official": null,
+   "resources": "See also:\n\n- [Account Balance (File A)](?glossary=account-balance-file-a)\n- [Account Breakdown by Program Activity & Object Class (File B)](?glossary=account-breakdown-by-program-activity-object-class-file-b)\n- [Awards Data (File D)](?glossary=awards-data-file-d)\n\nFor more information on data elements within each Account File, see our [Data Dictionary](https://www.usaspending.gov/data-dictionary)"
+  },
+  {
+   "term": "Award",
+   "slug": "award",
+   "data_act_term": null,
+   "plain": "Money the federal government has promised to pay a recipient. Funding may be awarded to a company, organization, government entity (i.e., state, local, tribal, federal, or foreign), or individual. It may be obligated (promised) in the form of a contract, grant, loan, insurance, direct payment, etc.",
+   "official": null,
+   "resources": null
+  }
+ ]
+}

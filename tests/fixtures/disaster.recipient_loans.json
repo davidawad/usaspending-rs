@@ -1,0 +1,53 @@
+{
+ "totals": {
+  "obligation": 851948854544.53,
+  "outlay": 851919386927.88,
+  "face_value_of_loan": 1190250491614.36,
+  "award_count": 14961653
+ },
+ "results": [
+  {
+   "id": null,
+   "code": "DUNS Number not provided",
+   "description": "REDACTED DUE TO PII",
+   "award_count": 217986,
+   "obligation": 1669409802.4,
+   "outlay": 1669284392.81,
+   "face_value_of_loan": 10348663163.5
+  },
+  {
+   "id": [
+    "1a801d19-de2b-f6a9-6461-9707c84df465-R"
+   ],
+   "code": "DUNS Number not provided",
+   "description": "UBER",
+   "award_count": 1937,
+   "obligation": 5924540.44,
+   "outlay": 5924540.44,
+   "face_value_of_loan": 38074132.07
+  },
+  {
+   "id": [
+    "e0581a6d-170a-96ef-b077-cb9b7974dcc9-R"
+   ],
+   "code": "DUNS Number not provided",
+   "description": "SELF EMPLOYED",
+   "award_count": 727,
+   "obligation": 7316961.76,
+   "outlay": 7316961.76,
+   "face_value_of_loan": 14878892.01
+  }
+ ],
+ "page_metadata": {
+  "page": 1,
+  "total": 10000,
+  "limit": 10,
+  "next": 2,
+  "previous": null,
+  "hasNext": true,
+  "hasPrevious": false
+ },
+ "messages": [
+  "Notice! API Request is capped at 10,000 results. Either download to view all results or filter using the 'query' attribute."
+ ]
+}

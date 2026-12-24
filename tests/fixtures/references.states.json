@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "fips": "02",
+   "code": "AK",
+   "name": "ALASKA"
+  },
+  {
+   "fips": "01",
+   "code": "AL",
+   "name": "ALABAMA"
+  },
+  {
+   "fips": "05",
+   "code": "AR",
+   "name": "ARKANSAS"
+  }
+ ]
+}

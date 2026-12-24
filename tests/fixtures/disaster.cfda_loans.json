@@ -1,0 +1,64 @@
+{
+ "totals": {
+  "obligation": 851948854544.53,
+  "outlay": 851919386927.88,
+  "face_value_of_loan": 1190250491614.36,
+  "award_count": 14961653
+ },
+ "results": [
+  {
+   "id": 3169,
+   "code": "59.073",
+   "description": "Paycheck Protection Loan Program (PPP)",
+   "award_count": 11202968,
+   "resource_link": "https://sam.gov/fal/475072686fee4adb9a67e8a9c06af5be/view",
+   "cfda_federal_agency": "SMALL BUSINESS ADMINISTRATION, SMALL BUSINESS ADMINISTRATION",
+   "cfda_objectives": "The Paycheck Protection Program established by the CARES Act is implemented by the Small Business Administration with support from the Department of the Treasury. The effective period began March 27, 2020 through August 8, 2020. The Economic Aid to Hard-Hit Small Businesses, Nonprofits and Venues Act (Economic Aid Act) enacted on December 27, 2020, provided appropriations through May 31, 2021 or until funds are expended, for the PPP loan program. SBA reopened the Paycheck Protection Program (PPP) for First Draw Loans the week of January 11, 2021. First Draw PPP Loans can be used to help fund payroll costs, including benefits. Funds can also be used to pay for mortgage interest, rent, utilities, worker protection costs related to COVID-19, uninsured property damage costs caused by looting or vandalism during 2020, and certain supplier costs and expenses for operations. Additionally, The Paycheck Protection Program (PPP) now allows certain eligible borrowers that previously received a PPP loan to apply for a Second Draw PPP Loan with the same general loan terms as their First Draw PPP Loan. Second Draw PPP Loans can be used to help fund payroll costs, including benefits. Funds can also be used to pay for mortgage interest, rent, utilities, worker protection costs related to COVID-19, uninsured property damage costs caused by looting or vandalism during 2020, and certain supplier costs and expenses for operations\nBusiness Entities (partnerships, corporations, LLC), Sole Proprietors, independent Contractors,  501(c)(3) nonprofit organizations, 501(c)(6)Organization, 501(C) 19Veterans organizations, and Tribal businesses described in the Small Business Act, maybe eligible if they also meet program size standards and certain limitations.",
+   "cfda_website": "http://www.sba.gov",
+   "applicant_eligibility": "Additional information is available on SBA's website at www.sba.gov",
+   "beneficiary_eligibility": "Not for Profit Entities and Small businesses that meet the size and eligibility standards \nwww.treasury.gov",
+   "obligation": 805752151862.84,
+   "outlay": 805751914360.87,
+   "face_value_of_loan": 786958084445.8
+  },
+  {
+   "id": 1267,
+   "code": "59.008",
+   "description": "Disaster Assistance Loans",
+   "award_count": 3714519,
+   "resource_link": "https://sam.gov/fal/2ed23c1c295b4a2e9bf3e0dfe09df810/view",
+   "cfda_federal_agency": "SMALL BUSINESS ADMINISTRATION, SMALL BUSINESS ADMINISTRATION",
+   "cfda_objectives": "To provide loans to the survivors of declared disasters for uninsured or otherwise uncompensated physical damage and economic injury.",
+   "cfda_website": "http://www.sba.gov/Disaster",
+   "applicant_eligibility": "Eligible applicants must have suffered physical property loss or economic injury as a result of a disaster which occurred in an area declared by the President or SBA. They must also demonstrate an ability and willingness to repay the loan. Business concerns, charitable and private nonprofit organizations and individuals are eligible to apply for assistance.",
+   "beneficiary_eligibility": "Beneficiary eligibility is the same as applicant eligibility.\nBusiness concerns, charitable and private nonprofit organizations, and individuals.  Agricultural enterprises are ineligible.",
+   "obligation": 44586443351.97,
+   "outlay": 44585728353.71,
+   "face_value_of_loan": 370420192059.44
+  },
+  {
+   "id": 1269,
+   "code": "59.012",
+   "description": "7(a) Loan Guarantees",
+   "award_count": 37515,
+   "resource_link": "https://sam.gov/fal/cce48ca5052a4458a3a6d99a7fac2a5d/view",
+   "cfda_federal_agency": "SMALL BUSINESS ADMINISTRATION, SMALL BUSINESS ADMINISTRATION",
+   "cfda_objectives": "Provides aid and assistance to small businesses by providing SBA guarantees on loans from lenders to eligible for-profit small businesses, which are unable to obtain financing in the private credit marketplace but can demonstrate an ability to repay loans if granted, in a timely manner. The SBA guarantees 7(a) Program Loans through various loan processing methods including: (1) Standard 7(a) Loans; (2) 7(a) Small Loans; (3) SBA Express Loans; (4) CAPLine Loans; (5) the Qualified Employee Trust (ESOP) Loans; (6) International Trade Loans; (7) Export Express Loans; (8) Export Working Capital Program (EWCP) Loans; (9) Manufacturers’ Access to Revolving Credit (MARC) Loans;  and (10) Pilot (temporary) Programs.",
+   "cfda_website": "http://www.sba.gov/funding-programs/loans",
+   "applicant_eligibility": "Small Business is based the  size standard on either number of employees or annual receipts based on the North American Industry Classification system (NAICS)",
+   "beneficiary_eligibility": "Small Business is based the  size standard on either number of employees or annual receipts based on the North American Industry Classification system (NAICS)",
+   "obligation": 1461280213.35,
+   "outlay": 1453493789.66,
+   "face_value_of_loan": 27057897802.47
+  }
+ ],
+ "page_metadata": {
+  "page": 1,
+  "total": 9,
+  "limit": 10,
+  "next": null,
+  "previous": null,
+  "hasNext": false,
+  "hasPrevious": false
+ }
+}

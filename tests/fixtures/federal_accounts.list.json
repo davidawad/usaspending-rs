@@ -1,0 +1,40 @@
+{
+ "count": 4,
+ "limit": 10,
+ "page": 1,
+ "fy": "2018",
+ "keyword": null,
+ "next": null,
+ "previous": null,
+ "hasNext": false,
+ "hasPrevious": false,
+ "results": [
+  {
+   "account_id": 6101,
+   "account_number": "339-1400",
+   "account_name": "Commodity Futures Trading Commission",
+   "budgetary_resources": 243016179.45,
+   "agency_identifier": "339",
+   "managing_agency": "Commodity Futures Trading Commission",
+   "managing_agency_acronym": "CFTC"
+  },
+  {
+   "account_id": 6103,
+   "account_number": "339-4334",
+   "account_name": "Commodity Futures Trading Commission Customer Protection Fund, Commodity Futures Trading Commission",
+   "budgetary_resources": 239490096.43,
+   "agency_identifier": "339",
+   "managing_agency": "Commodity Futures Trading Commission",
+   "managing_agency_acronym": "CFTC"
+  },
+  {
+   "account_id": 6102,
+   "account_number": "339-1402",
+   "account_name": "Expenses, Commodity Futures Trading Commission, Unliquidating Deficiency",
+   "budgetary_resources": -149391065.92,
+   "agency_identifier": "339",
+   "managing_agency": "Commodity Futures Trading Commission",
+   "managing_agency_acronym": "CFTC"
+  }
+ ]
+}

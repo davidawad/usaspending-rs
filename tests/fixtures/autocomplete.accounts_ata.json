@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "ata": "020",
+   "agency_name": "Department of the Treasury",
+   "agency_abbreviation": "TREAS"
+  },
+  {
+   "ata": "024",
+   "agency_name": "Office of Personnel Management",
+   "agency_abbreviation": "OPM"
+  },
+  {
+   "ata": "028",
+   "agency_name": "Social Security Administration",
+   "agency_abbreviation": "SSA"
+  }
+ ]
+}

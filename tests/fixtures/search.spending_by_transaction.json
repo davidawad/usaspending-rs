@@ -1,0 +1,52 @@
+{
+ "limit": 35,
+ "results": [
+  {
+   "Award ID": "W58P0522C0009",
+   "Mod": "0",
+   "Recipient Name": "IHEALTH LABS INC.",
+   "Action Date": "2022-01-13",
+   "Transaction Amount": 1275000000.0,
+   "Awarding Agency": "Department of Defense",
+   "Awarding Sub Agency": "Department of the Army",
+   "Award Type": "DEFINITIVE CONTRACT",
+   "generated_internal_id": "CONT_AWD_W58P0522C0009_9700_-NONE-_-NONE-",
+   "internal_id": 186589470
+  },
+  {
+   "Award ID": "N0001917C0015",
+   "Mod": "P00008",
+   "Recipient Name": "BELL BOEING JOINT PROJECT OFFICE",
+   "Action Date": "2018-06-29",
+   "Transaction Amount": 1113956971.38,
+   "Awarding Agency": "Department of Defense",
+   "Awarding Sub Agency": "Department of the Navy",
+   "Award Type": "DEFINITIVE CONTRACT",
+   "generated_internal_id": "CONT_AWD_N0001917C0015_9700_-NONE-_-NONE-",
+   "internal_id": 143101295
+  },
+  {
+   "Award ID": "W58P0522C0008",
+   "Mod": "P00003",
+   "Recipient Name": "ABBOTT RAPID DX NORTH AMERICA LLC",
+   "Action Date": "2022-03-23",
+   "Transaction Amount": 1000541500.0,
+   "Awarding Agency": "Department of Defense",
+   "Awarding Sub Agency": "Department of the Army",
+   "Award Type": "DEFINITIVE CONTRACT",
+   "generated_internal_id": "CONT_AWD_W58P0522C0008_9700_-NONE-_-NONE-",
+   "internal_id": 186589469
+  }
+ ],
+ "page_metadata": {
+  "page": 1,
+  "next": 2,
+  "previous": null,
+  "hasNext": true,
+  "hasPrevious": false
+ },
+ "messages": [
+  "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. ",
+  "The following filters from the request were not used: {'keyword_search'}. See https://api.usaspending.gov/docs/endpoints for a list of appropriate filters"
+ ]
+}

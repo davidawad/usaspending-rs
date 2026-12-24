@@ -1,0 +1,34 @@
+{
+ "results": [
+  {
+   "id": "1005",
+   "ancestors": [
+    "Product",
+    "10"
+   ],
+   "description": "GUNS, THROUGH 30MM",
+   "count": 0,
+   "children": null
+  },
+  {
+   "id": "1010",
+   "ancestors": [
+    "Product",
+    "10"
+   ],
+   "description": "GUNS, OVER 30MM UP TO 75MM",
+   "count": 0,
+   "children": null
+  },
+  {
+   "id": "1015",
+   "ancestors": [
+    "Product",
+    "10"
+   ],
+   "description": "GUNS, 75MM THROUGH 125MM",
+   "count": 0,
+   "children": null
+  }
+ ]
+}

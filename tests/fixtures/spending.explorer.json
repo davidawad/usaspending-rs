@@ -1,0 +1,30 @@
+{
+ "total": 10758018561.52,
+ "end_date": "2019-12-31T00:00:00Z",
+ "results": [
+  {
+   "id": "2ab0e4a1-2761-2380-7a3d-9f54f1ceaaf5",
+   "type": "recipient",
+   "name": "DEPARTMENT OF EDUCATION CALIFORNIA",
+   "code": "DEPARTMENT OF EDUCATION CALIFORNIA",
+   "amount": 1338785075.0,
+   "total": 1338785075.0
+  },
+  {
+   "id": "05419ed6-1ee0-b61b-515b-abc6bfd622a6",
+   "type": "recipient",
+   "name": "TX EDUCATION AGENCY",
+   "code": "TX EDUCATION AGENCY",
+   "amount": 1049216400.0,
+   "total": 1049216400.0
+  },
+  {
+   "id": "a189d720-b766-95c7-8e39-d6a56e43905a",
+   "type": "recipient",
+   "name": "NEW YORK STATE EDUCATION DEPARTMENT",
+   "code": "NEW YORK STATE EDUCATION DEPARTMENT",
+   "amount": 849061298.0,
+   "total": 849061298.0
+  }
+ ]
+}

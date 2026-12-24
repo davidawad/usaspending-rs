@@ -1,0 +1,31 @@
+{
+ "codes": [
+  {
+   "code": "1",
+   "public_law": "Non-emergency P.L. 117-58",
+   "title": "Infrastructure Investment and Jobs Act",
+   "disaster": "infrastructure",
+   "urls": [
+    "http://www.govinfo.gov/content/pkg/PLAW-117publ58/pdf/PLAW-117publ58.pdf"
+   ]
+  },
+  {
+   "code": "2",
+   "public_law": "Emergency P.L. 117-70",
+   "title": "Further Extending Government Funding Act",
+   "disaster": null,
+   "urls": [
+    "http://www.govinfo.gov/content/pkg/PLAW-117publ70/pdf/PLAW-117publ70.pdf"
+   ]
+  },
+  {
+   "code": "3",
+   "public_law": "Emergency P.L. 117-103",
+   "title": "Consolidated Appropriations Act, 2022",
+   "disaster": null,
+   "urls": [
+    "http://www.govinfo.gov/content/pkg/PLAW-117publ103/pdf/PLAW-117publ103.pdf"
+   ]
+  }
+ ]
+}

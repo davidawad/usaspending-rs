@@ -1,0 +1,16 @@
+{
+ "fiscal_year": 2027,
+ "id": 3356,
+ "agency_identifier": "011",
+ "main_account_code": "1022",
+ "account_title": "International Narcotics Control and Law Enforcement, International Security Assistance, State",
+ "federal_account_code": "011-1022",
+ "parent_agency_toptier_code": "019",
+ "parent_agency_name": "Department of State",
+ "bureau_name": "Other",
+ "bureau_slug": "other",
+ "total_obligated_amount": null,
+ "total_gross_outlay_amount": null,
+ "total_budgetary_resources": null,
+ "children": []
+}

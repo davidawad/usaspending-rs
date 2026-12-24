@@ -1,0 +1,37 @@
+[package]
+name = "usaspending-rs"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.80"
+description = "Typed async client and CLI for every endpoint of the USAspending.gov API (federal awards, spending, agencies, recipients, downloads)"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/davidawad/usaspending-rs"
+readme = "README.md"
+keywords = ["usaspending", "federal", "spending", "contracts", "grants"]
+categories = ["api-bindings", "finance", "command-line-utilities"]
+exclude = ["contracts/", "tests/fixtures/"]
+
+[lib]
+name = "usaspending"
+path = "src/lib.rs"
+
+[[bin]]
+name = "usaspending"
+path = "src/main.rs"
+required-features = ["cli"]
+
+[features]
+default = ["cli"]
+cli = ["dep:clap", "tokio/rt-multi-thread", "tokio/macros"]
+
+[dependencies]
+clap = { version = "4", features = ["env", "string"], optional = true }
+fastrand = "2"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+thiserror = "2"
+tokio = { version = "1", default-features = false, features = ["time"] }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "io-util"] }

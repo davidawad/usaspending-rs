@@ -1,0 +1,66 @@
+{
+ "spending_level": "awards",
+ "limit": 10,
+ "results": [
+  {
+   "internal_id": 188439635,
+   "Award ID": "ZZ65",
+   "Recipient Name": "ATT MOBILITY LLC",
+   "Start Date": "2016-12-30",
+   "End Date": "2018-12-31",
+   "Award Amount": 5947.04,
+   "Awarding Agency": "Department of Defense",
+   "Awarding Sub Agency": "Department of the Army",
+   "Contract Award Type": "BPA CALL",
+   "Award Type": null,
+   "Funding Agency": "Department of Defense",
+   "Funding Sub Agency": "Department of the Army",
+   "awarding_agency_id": 1173,
+   "agency_slug": "department-of-defense",
+   "generated_internal_id": "CONT_AWD_ZZ65_9700_W91RUS11A0007_9700"
+  },
+  {
+   "internal_id": 188439606,
+   "Award ID": "ZZ62",
+   "Recipient Name": "COOPER BUILDING SERVICES, LLC",
+   "Start Date": "2018-01-24",
+   "End Date": "2019-04-26",
+   "Award Amount": 1893441.0,
+   "Awarding Agency": "Department of Defense",
+   "Awarding Sub Agency": "Department of the Army",
+   "Contract Award Type": "DELIVERY ORDER",
+   "Award Type": null,
+   "Funding Agency": "Department of Defense",
+   "Funding Sub Agency": "Department of the Air Force",
+   "awarding_agency_id": 1173,
+   "agency_slug": "department-of-defense",
+   "generated_internal_id": "CONT_AWD_ZZ62_9700_W912L812D0024_9700"
+  },
+  {
+   "internal_id": 188439594,
+   "Award ID": "ZZ61",
+   "Recipient Name": "ATT MOBILITY LLC",
+   "Start Date": "2016-12-30",
+   "End Date": "2018-12-31",
+   "Award Amount": 98325.68,
+   "Awarding Agency": "Department of Defense",
+   "Awarding Sub Agency": "Department of the Army",
+   "Contract Award Type": "BPA CALL",
+   "Award Type": null,
+   "Funding Agency": "Department of Defense",
+   "Funding Sub Agency": "Department of the Army",
+   "awarding_agency_id": 1173,
+   "agency_slug": "department-of-defense",
+   "generated_internal_id": "CONT_AWD_ZZ61_9700_W91RUS11A0007_9700"
+  }
+ ],
+ "page_metadata": {
+  "page": 1,
+  "hasNext": true,
+  "last_record_unique_id": 188436787,
+  "last_record_sort_value": "ZX01"
+ },
+ "messages": [
+  "For searches, time period start and end dates are currently limited to an earliest date of 2007-10-01.  For data going back to 2000-10-01, use either the Custom Award Download feature on the website or one of our download or bulk_download API endpoints as listed on https://api.usaspending.gov/docs/endpoints. "
+ ]
+}

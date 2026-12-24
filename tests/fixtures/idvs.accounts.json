@@ -1,0 +1,22 @@
+{
+ "results": [
+  {
+   "total_transaction_obligated_amount": 2609052085.95,
+   "federal_account": "020-4159",
+   "account_title": "United States Mint Public Enterprise Fund, Treasury",
+   "funding_agency_abbreviation": "TREAS",
+   "funding_agency_name": "Department of the Treasury",
+   "funding_agency_id": 487,
+   "funding_toptier_agency_id": 22,
+   "funding_agency_slug": "department-of-the-treasury"
+  }
+ ],
+ "page_metadata": {
+  "page": 1,
+  "count": 1,
+  "next": null,
+  "previous": null,
+  "hasNext": false,
+  "hasPrevious": false
+ }
+}

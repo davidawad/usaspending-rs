@@ -1,0 +1,22 @@
+{
+ "results": [
+  {
+   "fiscal_year": 2027,
+   "fiscal_period": 2,
+   "total_budgetary_resources": 8299902857222.79
+  },
+  {
+   "fiscal_year": 2026,
+   "fiscal_period": 12,
+   "total_budgetary_resources": 14142952299307.62
+  },
+  {
+   "fiscal_year": 2026,
+   "fiscal_period": 11,
+   "total_budgetary_resources": 16181198695809.91
+  }
+ ],
+ "messages": [
+  "Account data powering this endpoint were first collected in FY2017 Q2 under the DATA Act; as such, there are no data available for prior fiscal years."
+ ]
+}

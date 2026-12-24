@@ -1,0 +1,5 @@
+repo: https://github.com/fedspendingtransparency/usaspending-api
+path: usaspending_api/api_contracts/contracts
+commit: 996b1f1d3b8ba8e7dac8f893e826a7c6377fc253
+date: 2026-12-11
+license: CC0-1.0 (see LICENSE-CC0)

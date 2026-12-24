@@ -1,0 +1,31 @@
+{
+ "filter": {
+  "filters": {
+   "keyword": {},
+   "setAside": [],
+   "awardType": [],
+   "pricingType": [],
+   "selectedPSC": {},
+   "awardAmounts": {},
+   "selectedCFDA": {},
+   "timePeriodFY": [
+    "2019"
+   ],
+   "recipientType": [],
+   "selectedNAICS": {},
+   "timePeriodEnd": null,
+   "extentCompeted": [],
+   "timePeriodType": "fy",
+   "timePeriodStart": null,
+   "selectedAwardIDs": {},
+   "selectedLocations": {},
+   "selectedRecipients": [],
+   "locationDomesticForeign": "all",
+   "selectedFundingAgencies": {},
+   "recipientDomesticForeign": "all",
+   "selectedAwardingAgencies": {},
+   "selectedRecipientLocations": {}
+  },
+  "version": "2017-11-21"
+ }
+}

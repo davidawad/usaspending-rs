@@ -1,0 +1,48 @@
+{
+ "totals": {
+  "obligation": 3103902619133.49,
+  "outlay": 3087108797374.53,
+  "total_budgetary_resources": 3195663215471.06
+ },
+ "results": [
+  {
+   "id": 1522,
+   "code": "077",
+   "description": "U.S. International Development Finance Corporation",
+   "children": [],
+   "award_count": null,
+   "obligation": 99043.63,
+   "outlay": 99043.63,
+   "total_budgetary_resources": 99043.63
+  },
+  {
+   "id": 1475,
+   "code": "418",
+   "description": "National Endowment for the Humanities",
+   "children": [],
+   "award_count": null,
+   "obligation": 74490624.62,
+   "outlay": 74490624.62,
+   "total_budgetary_resources": 74490624.62
+  },
+  {
+   "id": 1474,
+   "code": "474",
+   "description": "Institute of Museum and Library Services",
+   "children": [],
+   "award_count": null,
+   "obligation": 49226387.59,
+   "outlay": 49226387.59,
+   "total_budgetary_resources": 49226387.59
+  }
+ ],
+ "page_metadata": {
+  "page": 1,
+  "total": 39,
+  "limit": 10,
+  "next": 2,
+  "previous": null,
+  "hasNext": true,
+  "hasPrevious": false
+ }
+}

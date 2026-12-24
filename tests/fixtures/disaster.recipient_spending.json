@@ -1,0 +1,49 @@
+{
+ "totals": {
+  "obligation": 1480470797318.72,
+  "outlay": 1476596644157.26,
+  "award_count": 21224891
+ },
+ "results": [
+  {
+   "id": null,
+   "code": "DUNS Number not provided",
+   "description": "REDACTED DUE TO PII",
+   "award_count": 445413,
+   "obligation": 2362502300.78,
+   "outlay": 2384153758.69
+  },
+  {
+   "id": [
+    "0ca02faf-83b1-897b-4483-c1f808328681-R"
+   ],
+   "code": "DUNS Number not provided",
+   "description": "N/A",
+   "award_count": 52532,
+   "obligation": 163520436.13,
+   "outlay": 163520436.13
+  },
+  {
+   "id": [
+    "0e75b387-8a5a-7fa6-18fe-321b4d4f1734-R"
+   ],
+   "code": "DUNS Number not provided",
+   "description": "NONE",
+   "award_count": 31361,
+   "obligation": 88110484.92,
+   "outlay": 88110484.92
+  }
+ ],
+ "page_metadata": {
+  "page": 1,
+  "total": 10000,
+  "limit": 10,
+  "next": 2,
+  "previous": null,
+  "hasNext": true,
+  "hasPrevious": false
+ },
+ "messages": [
+  "Notice! API Request is capped at 10,000 results. Either download to view all results or filter using the 'query' attribute."
+ ]
+}

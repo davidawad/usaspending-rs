@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1233" height="398" font-family="Menlo, Monaco, Courier New, monospace" font-size="18">
+<rect width="1233" height="398" rx="12" fill="#1e2127"/>
+<circle cx="28" cy="26" r="7" fill="#ff5f56"/><circle cx="52" cy="26" r="7" fill="#ffbd2e"/><circle cx="76" cy="26" r="7" fill="#27c93f"/>
+<text x="28" y="66" fill="#7f848e" xml:space="preserve">$ cargo run -q -- endpoints | grep 'search spending' | tr -s ' ' | cut -d' ' -f1-4 | head -12</text>
+<text x="28" y="92" fill="#d7dae0" xml:space="preserve">POST /api/v2/search/spending_by_award/ search spending_by_award</text>
+<text x="28" y="118" fill="#d7dae0" xml:space="preserve">POST /api/v2/search/spending_by_award_count/ search spending_by_award_count</text>
+<text x="28" y="144" fill="#d7dae0" xml:space="preserve">POST /api/v2/search/spending_by_category search spending_by_category</text>
+<text x="28" y="170" fill="#d7dae0" xml:space="preserve">POST /api/v2/search/spending_by_category/awarding_agency/ search spending_by_category_awarding_agency</text>
+<text x="28" y="196" fill="#d7dae0" xml:space="preserve">POST /api/v2/search/spending_by_category/awarding_subagency/ search spending_by_category_awarding_subagency</text>
+<text x="28" y="222" fill="#d7dae0" xml:space="preserve">POST /api/v2/search/spending_by_category/cfda/ search spending_by_category_cfda</text>
+<text x="28" y="248" fill="#d7dae0" xml:space="preserve">POST /api/v2/search/spending_by_category/country/ search spending_by_category_country</text>
+<text x="28" y="274" fill="#d7dae0" xml:space="preserve">POST /api/v2/search/spending_by_category/county/ search spending_by_category_county</text>
+<text x="28" y="300" fill="#d7dae0" xml:space="preserve">POST /api/v2/search/spending_by_category/defc/ search spending_by_category_defc</text>
+<text x="28" y="326" fill="#d7dae0" xml:space="preserve">POST /api/v2/search/spending_by_category/district/ search spending_by_category_district</text>
+<text x="28" y="352" fill="#d7dae0" xml:space="preserve">POST /api/v2/search/spending_by_category/federal_account/ search spending_by_category_federal_account</text>
+<text x="28" y="378" fill="#d7dae0" xml:space="preserve">POST /api/v2/search/spending_by_category/funding_agency/ search spending_by_category_funding_agency</text>
+</svg>

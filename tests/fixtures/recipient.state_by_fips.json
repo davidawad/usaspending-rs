@@ -1,0 +1,18 @@
+{
+ "name": "Virginia",
+ "code": "VA",
+ "fips": "51",
+ "type": "state",
+ "population": 8470020,
+ "pop_year": 2017,
+ "pop_source": "U.S. Census Bureau, 2017 Population Estimate",
+ "median_household_income": 68114.0,
+ "mhi_year": 2016,
+ "mhi_source": "U.S. Census Bureau, 2016 American Community Survey 1-Year Estimates",
+ "total_prime_amount": 17141693089.64,
+ "total_prime_awards": 72997,
+ "total_face_value_loan_amount": 702284647.34,
+ "total_face_value_loan_prime_awards": 1390,
+ "award_amount_per_capita": 2023.81,
+ "total_outlays": 0.0
+}

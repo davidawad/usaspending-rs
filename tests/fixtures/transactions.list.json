@@ -1,0 +1,50 @@
+{
+ "page_metadata": {
+  "page": 1,
+  "next": null,
+  "previous": null,
+  "hasNext": false,
+  "hasPrevious": false
+ },
+ "results": [
+  {
+   "id": "CONT_TX_9700_-NONE-_N0001917C0015_P00068_-NONE-_0",
+   "type": "D",
+   "type_description": "DEFINITIVE CONTRACT",
+   "action_date": "2023-08-28",
+   "action_type": "C",
+   "action_type_description": "FUNDING ONLY ACTION",
+   "modification_number": "P00068",
+   "description": "V-22 PRODUCTION",
+   "federal_action_obligation": -11500000.0,
+   "face_value_loan_guarantee": 0.0,
+   "original_loan_subsidy_cost": 0.0
+  },
+  {
+   "id": "CONT_TX_9700_-NONE-_N0001917C0015_P00092_-NONE-_0",
+   "type": "D",
+   "type_description": "DEFINITIVE CONTRACT",
+   "action_date": "2026-04-10",
+   "action_type": "B",
+   "action_type_description": "SUPPLEMENTAL AGREEMENT FOR WORK WITHIN SCOPE",
+   "modification_number": "P00092",
+   "description": "*MYP3 COMPONENTS LOB TRADE TO SUPPORT LOT 27 *MYP3 TAGB / CMV 2041 H-5 EXTENSION *DEOBLIGATE CANCELING FUNDS FROM CLINS 2101, 2104, AND 2105, EXCESS FUNDS FROM CLINS 2201 AND 2204 *PROCURE V-22 SPECIAL TOOLING FOR (PRGB) TEST STAND PARTS",
+   "federal_action_obligation": -10798617.37,
+   "face_value_loan_guarantee": 0.0,
+   "original_loan_subsidy_cost": 0.0
+  },
+  {
+   "id": "CONT_TX_9700_-NONE-_N0001917C0015_P00076_-NONE-_0",
+   "type": "D",
+   "type_description": "DEFINITIVE CONTRACT",
+   "action_date": "2024-09-27",
+   "action_type": "B",
+   "action_type_description": "SUPPLEMENTAL AGREEMENT FOR WORK WITHIN SCOPE",
+   "modification_number": "P00076",
+   "description": "THE PURPOSE OF THIS MODIFICATION IS TO INCORPORATE THE CC-RAM PMI DE-SCOPE, AND OTHER MISC ACTIONS DESCRIBED IN BOX 14.",
+   "federal_action_obligation": -6391724.99,
+   "face_value_loan_guarantee": 0.0,
+   "original_loan_subsidy_cost": 0.0
+  }
+ ]
+}

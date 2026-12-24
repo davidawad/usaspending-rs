@@ -1,0 +1,57 @@
+{
+ "count": 15,
+ "results": {
+  "countries": [
+   {
+    "country_name": "DENMARK",
+    "country_code": "DNK"
+   }
+  ],
+  "cities": [
+   {
+    "country_name": "MALI",
+    "country_code": "MLI",
+    "city_name": "DENA"
+   },
+   {
+    "country_name": "IRAN",
+    "country_code": "IRN",
+    "city_name": "DENJ"
+   },
+   {
+    "country_name": "INDIA",
+    "country_code": "IND",
+    "city_name": "DENA"
+   }
+  ],
+  "counties": [
+   {
+    "country_name": "UNITED STATES",
+    "country_code": "USA",
+    "state_name": "ALASKA",
+    "state_abbreviation": "AK",
+    "county_name": "DENALI",
+    "county_fips": "02068"
+   },
+   {
+    "country_name": "UNITED STATES",
+    "country_code": "USA",
+    "state_name": "TEXAS",
+    "state_abbreviation": "TX",
+    "county_name": "DENTON",
+    "county_fips": "48121"
+   },
+   {
+    "country_name": "UNITED STATES",
+    "country_code": "USA",
+    "state_name": "MISSOURI",
+    "state_abbreviation": "MO",
+    "county_name": "DENT",
+    "county_fips": "29065"
+   }
+  ]
+ },
+ "messages": [
+  ""
+ ]
+}

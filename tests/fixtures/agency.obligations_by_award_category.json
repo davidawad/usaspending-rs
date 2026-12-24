@@ -1,0 +1,17 @@
+{
+ "total_aggregated_amount": 10152312592.19,
+ "results": [
+  {
+   "category": "contracts",
+   "aggregated_amount": 155522440.4
+  },
+  {
+   "category": "direct_payments",
+   "aggregated_amount": 8862779273.27
+  },
+  {
+   "category": "grants",
+   "aggregated_amount": 1919194656.46
+  }
+ ]
+}

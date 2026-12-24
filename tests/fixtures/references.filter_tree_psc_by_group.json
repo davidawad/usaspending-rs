@@ -1,0 +1,31 @@
+{
+ "results": [
+  {
+   "id": "10",
+   "ancestors": [
+    "Product"
+   ],
+   "description": "WEAPONS",
+   "count": 15,
+   "children": null
+  },
+  {
+   "id": "11",
+   "ancestors": [
+    "Product"
+   ],
+   "description": "NUCLEAR ORDNANCE",
+   "count": 12,
+   "children": null
+  },
+  {
+   "id": "12",
+   "ancestors": [
+    "Product"
+   ],
+   "description": "FIRE CONTROL EQPT.",
+   "count": 12,
+   "children": null
+  }
+ ]
+}

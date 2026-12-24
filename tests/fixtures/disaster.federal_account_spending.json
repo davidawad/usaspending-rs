@@ -1,0 +1,58 @@
+{
+ "results": [
+  {
+   "id": 6375,
+   "code": "013-0561",
+   "description": "Connecting Minority Communities Fund, National Telecommunications and Information Administration, Commerce",
+   "award_count": null,
+   "obligation": 268341538.89,
+   "outlay": 255381677.5,
+   "total_budgetary_resources": 274983316.0,
+   "children": [
+    {
+     "id": 80561,
+     "code": "013-X-0561-000",
+     "description": "Connecting Minority Communities Fund, National Telecommunications and Information Administration, Commerce",
+     "award_count": null,
+     "obligation": 268341538.89,
+     "outlay": 255381677.5,
+     "total_budgetary_resources": 274983316.0
+    }
+   ]
+  },
+  {
+   "id": 6374,
+   "code": "013-0560",
+   "description": "Broadband Connectivity Fund, National Telecommunications and Information Administration, Commerce",
+   "award_count": null,
+   "obligation": 1280296160.69,
+   "outlay": 759378452.73,
+   "total_budgetary_resources": 1286927171.0,
+   "children": [
+    {
+     "id": 80562,
+     "code": "013-X-0560-000",
+     "description": "Broadband Connectivity Fund, National Telecommunications and Information Administration, Commerce",
+     "award_count": null,
+     "obligation": 1280296160.69,
+     "outlay": 759378452.73,
+     "total_budgetary_resources": 1286927171.0
+    }
+   ]
+  }
+ ],
+ "page_metadata": {
+  "page": 1,
+  "total": 259,
+  "limit": 2,
+  "next": 2,
+  "previous": null,
+  "hasNext": true,
+  "hasPrevious": false
+ },
+ "totals": {
+  "obligation": 3103902619133.49,
+  "outlay": 3087108797374.53,
+  "total_budgetary_resources": 3195487849289.06
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "page_metadata": {
+  "count": 11928,
+  "page": 1,
+  "has_next_page": true,
+  "has_previous_page": false,
+  "next": "https://api.usaspending.gov/api/v2/award_spending/recipient/?awarding_agency_id=315&fiscal_year=2024&limit=3&page=2",
+  "current": "https://api.usaspending.gov/api/v2/award_spending/recipient/?awarding_agency_id=315&fiscal_year=2024&limit=3&page=1",
+  "previous": null
+ },
+ "results": [
+  {
+   "award_category": "other",
+   "obligated_amount": "2684447294.61",
+   "recipient": {
+    "recipient_name": "MISCELLANEOUS FOREIGN AWARDEES"
+   }
+  },
+  {
+   "award_category": "other",
+   "obligated_amount": "2050621301.00",
+   "recipient": {
+    "recipient_name": "HAUT COMMISSARIAT DES NATIONS UNIES POUR LES REFUGIERS"
+   }
+  },
+  {
+   "award_category": "other",
+   "obligated_amount": "1134886124.25",
+   "recipient": {
+    "recipient_name": "INTERNATIONAL ORGANIZATION FOR MIGRATION"
+   }
+  }
+ ]
+}

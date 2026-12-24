@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "code": "5P1SJEJ1Y7J",
+   "name": "TECHNICAL AND SCIENTIFIC ACTIVITIES",
+   "type": "PARK"
+  },
+  {
+   "code": "0001",
+   "name": "TECHNICAL AND SCIENTIFIC ACTIVITIES",
+   "type": "PAC/PAN"
+  },
+  {
+   "code": "0000",
+   "name": "OTHER/UNKNOWN",
+   "type": "PAC/PAN"
+  }
+ ],
+ "page_metadata": {
+  "page": 1,
+  "total": 3,
+  "limit": 10,
+  "next": null,
+  "previous": null,
+  "hasNext": false,
+  "hasPrevious": false
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "totals": {
+  "award_count": 16009808,
+  "face_value_of_loan": 1190437109999.46,
+  "obligation": 852062324004.06,
+  "outlay": 852032258837.21
+ },
+ "results": [
+  {
+   "id": "40",
+   "code": "40",
+   "description": "Grants and fixed charges",
+   "award_count": 16009808,
+   "obligation": 852062324004.06,
+   "outlay": 852032258837.21,
+   "face_value_of_loan": 1190437109999.46,
+   "children": [
+    {
+     "id": 141,
+     "code": "41.0",
+     "description": "Grants, subsidies, and contributions",
+     "award_count": 16009808,
+     "obligation": 852062324004.06,
+     "outlay": 852032258837.21,
+     "face_value_of_loan": 1190437109999.46
+    }
+   ]
+  }
+ ],
+ "page_metadata": {
+  "page": 1,
+  "total": 1,
+  "limit": 10,
+  "next": null,
+  "previous": null,
+  "hasNext": false,
+  "hasPrevious": false
+ }
+}

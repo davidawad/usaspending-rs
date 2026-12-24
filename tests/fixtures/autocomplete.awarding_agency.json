@@ -1,0 +1,46 @@
+{
+ "results": [
+  {
+   "id": 1137,
+   "toptier_flag": true,
+   "toptier_agency": {
+    "toptier_code": "347",
+    "abbreviation": "DNFSB",
+    "name": "Defense Nuclear Facilities Safety Board"
+   },
+   "subtier_agency": {
+    "abbreviation": "DNFSB",
+    "name": "Defense Nuclear Facilities Safety Board"
+   }
+  },
+  {
+   "id": 1173,
+   "toptier_flag": true,
+   "toptier_agency": {
+    "toptier_code": "097",
+    "abbreviation": "DOD",
+    "name": "Department of Defense"
+   },
+   "subtier_agency": {
+    "abbreviation": "DOD",
+    "name": "Department of Defense"
+   }
+  },
+  {
+   "id": 1216,
+   "toptier_flag": false,
+   "toptier_agency": {
+    "toptier_code": "097",
+    "abbreviation": "DOD",
+    "name": "Department of Defense"
+   },
+   "subtier_agency": {
+    "abbreviation": "DARPA",
+    "name": "Defense Advanced Research Projects Agency"
+   }
+  }
+ ],
+ "messages": [
+  "This endpoint is DEPRECATED. Please refer to the api contracts."
+ ]
+}

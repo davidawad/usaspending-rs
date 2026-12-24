@@ -1,0 +1,28 @@
+{
+ "results": [
+  {
+   "obligations": 12920415.5,
+   "code": "11.1",
+   "name": "Full-time permanent"
+  },
+  {
+   "obligations": 4814194.41,
+   "code": "12.1",
+   "name": "Civilian personnel benefits"
+  },
+  {
+   "obligations": 3376312.16,
+   "code": "25.1",
+   "name": "Advisory and assistance services"
+  }
+ ],
+ "page_metadata": {
+  "page": 1,
+  "total": 17,
+  "limit": 10,
+  "next": 2,
+  "previous": null,
+  "hasNext": true,
+  "hasPrevious": false
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "page_metadata": {
+  "page": 1,
+  "total": 111,
+  "limit": 10,
+  "next": 2,
+  "previous": null,
+  "hasNext": true,
+  "hasPrevious": false
+ },
+ "results": [
+  {
+   "agency_name": "Court Services and Offender Supervision Agency",
+   "abbreviation": "CSOSA",
+   "toptier_code": "9553",
+   "agency_id": 1528,
+   "current_total_budget_authority_amount": null,
+   "recent_publication_date": null,
+   "recent_publication_date_certified": false,
+   "tas_account_discrepancies_totals": {
+    "gtas_obligation_total": null,
+    "tas_accounts_total": null,
+    "tas_obligation_not_in_gtas_total": null,
+    "missing_tas_accounts_count": null
+   },
+   "obligation_difference": null,
+   "unlinked_contract_award_count": null,
+   "unlinked_assistance_award_count": null,
+   "assurance_statement_url": null
+  },
+  {
+   "agency_name": "Farm Credit System Insurance Corporation",
+   "abbreviation": "FCSIC",
+   "toptier_code": "7802",
+   "agency_id": 860,
+   "current_total_budget_authority_amount": null,
+   "recent_publication_date": null,
+   "recent_publication_date_certified": false,
+   "tas_account_discrepancies_totals": {
+    "gtas_obligation_total": null,
+    "tas_accounts_total": null,
+    "tas_obligation_not_in_gtas_total": null,
+    "missing_tas_accounts_count": null
+   },
+   "obligation_difference": null,
+   "unlinked_contract_award_count": null,
+   "unlinked_assistance_award_count": null,
+   "assurance_statement_url": null
+  },
+  {
+   "agency_name": "Consumer Financial Protection Bureau",
+   "abbreviation": "CFPB",
+   "toptier_code": "581",
+   "agency_id": 1158,
+   "current_total_budget_authority_amount": null,
+   "recent_publication_date": null,
+   "recent_publication_date_certified": false,
+   "tas_account_discrepancies_totals": {
+    "gtas_obligation_total": null,
+    "tas_accounts_total": null,
+    "tas_obligation_not_in_gtas_total": null,
+    "missing_tas_accounts_count": null
+   },
+   "obligation_difference": null,
+   "unlinked_contract_award_count": null,
+   "unlinked_assistance_award_count": null,
+   "assurance_statement_url": null
+  }
+ ],
+ "messages": []
+}

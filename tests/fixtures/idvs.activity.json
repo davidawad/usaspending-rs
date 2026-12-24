@@ -1,0 +1,67 @@
+{
+ "results": [
+  {
+   "award_id": 105439319,
+   "awarding_agency": "Department of the Treasury",
+   "awarding_agency_id": 487,
+   "generated_unique_award_id": "CONT_AWD_0025_2044_TMHQ10C0040_2044",
+   "period_of_performance_potential_end_date": "2010-06-21 00:00:00",
+   "parent_award_id": 189310933,
+   "parent_generated_unique_award_id": "CONT_IDV_TMHQ10C0040_2044",
+   "parent_award_piid": "TMHQ10C0040",
+   "obligated_amount": 74362933.35,
+   "awarded_amount": 74362933.35,
+   "period_of_performance_start_date": "2010-06-11",
+   "piid": "0025",
+   "recipient_name": "A-MARK PRECIOUS METALS, INC.",
+   "recipient_id": "15780210-826c-b52c-a2ea-4323ae3a95f8-C",
+   "grandchild": false,
+   "awarding_agency_slug": "department-of-the-treasury"
+  },
+  {
+   "award_id": 106258956,
+   "awarding_agency": "Department of the Treasury",
+   "awarding_agency_id": 487,
+   "generated_unique_award_id": "CONT_AWD_0084_2044_TMHQ10C0040_2044",
+   "period_of_performance_potential_end_date": "2013-05-13 00:00:00",
+   "parent_award_id": 189310933,
+   "parent_generated_unique_award_id": "CONT_IDV_TMHQ10C0040_2044",
+   "parent_award_piid": "TMHQ10C0040",
+   "obligated_amount": 60157288.12,
+   "awarded_amount": 60157288.12,
+   "period_of_performance_start_date": "2013-04-16",
+   "piid": "0084",
+   "recipient_name": "A-MARK PRECIOUS METALS, INC.",
+   "recipient_id": "15780210-826c-b52c-a2ea-4323ae3a95f8-C",
+   "grandchild": false,
+   "awarding_agency_slug": "department-of-the-treasury"
+  },
+  {
+   "award_id": 106035032,
+   "awarding_agency": "Department of the Treasury",
+   "awarding_agency_id": 487,
+   "generated_unique_award_id": "CONT_AWD_0061_2044_TMHQ10C0040_2044",
+   "period_of_performance_potential_end_date": "2011-05-09 00:00:00",
+   "parent_award_id": 189310933,
+   "parent_generated_unique_award_id": "CONT_IDV_TMHQ10C0040_2044",
+   "parent_award_piid": "TMHQ10C0040",
+   "obligated_amount": 33790139.73,
+   "awarded_amount": 33790139.73,
+   "period_of_performance_start_date": "2011-05-02",
+   "piid": "0061",
+   "recipient_name": "A-MARK PRECIOUS METALS, INC.",
+   "recipient_id": "15780210-826c-b52c-a2ea-4323ae3a95f8-C",
+   "grandchild": false,
+   "awarding_agency_slug": "department-of-the-treasury"
+  }
+ ],
+ "page_metadata": {
+  "page": 1,
+  "total": 1438,
+  "limit": 50,
+  "next": 2,
+  "previous": null,
+  "hasNext": true,
+  "hasPrevious": false
+ }
+}

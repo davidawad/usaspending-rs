@@ -1,0 +1,39 @@
+{
+ "agencies": {
+  "cfo_agencies": [
+   {
+    "name": "Department of Agriculture",
+    "toptier_agency_id": 14,
+    "toptier_code": "012"
+   },
+   {
+    "name": "Department of Commerce",
+    "toptier_agency_id": 15,
+    "toptier_code": "013"
+   },
+   {
+    "name": "Department of Defense",
+    "toptier_agency_id": 126,
+    "toptier_code": "097"
+   }
+  ],
+  "other_agencies": [
+   {
+    "name": "Access Board",
+    "toptier_agency_id": 102,
+    "toptier_code": "310"
+   },
+   {
+    "name": "Administrative Conference of the U.S.",
+    "toptier_agency_id": 92,
+    "toptier_code": "302"
+   },
+   {
+    "name": "Advisory Council on Historic Preservation",
+    "toptier_agency_id": 100,
+    "toptier_code": "306"
+   }
+  ]
+ },
+ "sub_agencies": []
+}
